@@ -1,0 +1,18 @@
+# Carry the Load: Caregiver Log
+
+> Carry the Load is an iPhone care log for the sibling who looks after an aging parent: log hours, tasks and costs, then send the family a weekly summary. No account.
+
+Carry the Load: Caregiver Log is an iPhone app by Hau Ha Cong. It is a family record, not medical, legal or tax advice.
+
+- App Store: https://apps.apple.com/us/app/id6846920907
+- Website and support: https://hauhc93.github.io/carrytheload/
+- Privacy: https://hauhc93.github.io/carrytheload/privacy.html
+
+## Facts
+- What is Carry the Load? Carry the Load is an iPhone care log for the person who looks after an aging parent. You log care time, tasks and money in one tap, and the app writes a weekly summary you can send to your family group chat. Your siblings do not need to install anything.
+- Do my brothers and sisters need the app? No. Add their names in Settings → Family. Tap Send to family group on the Summary tab and paste the message into your group chat (iMessage, WhatsApp, email…).
+- How is “who owes whom” calculated? Expenses marked Split with family are shared equally between everyone in the family. Expenses marked Just me or Parent's own money are not split. When someone pays you back, tap Paid on the Money tab.
+- What does the timer do? Tap Punch in when you start helping and Punch out when you leave. The time is saved as a care entry.
+- Where is my data? On your iPhone and in your own private iCloud. There is no account and nothing is sent to us. See the Privacy Policy.
+- What does Pro include? A one-time purchase (not a subscription): monthly PDF care report with an optional hourly value of care, receipt photos and CSV export. Restore a purchase in Settings → Restore Purchases.
+- Is this medical or legal advice? No. Carry the Load is a record kept by the family. If you use it to support a caregiver agreement or a benefits application, ask a professional.
